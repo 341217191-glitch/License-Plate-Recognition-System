@@ -1,0 +1,16 @@
+车牌识别系统 
+========================
+
+main.m                 主函数（GUIDE版），创建GUI界面并处理所有交互回调
+image_segmentation.m   图像分割与车牌定位，基于HSV颜色空间定位车牌区域
+yanse_shibie.m         车牌颜色识别，判断蓝牌/绿牌/黄牌/白牌
+rando_bianhuan.m       倾斜校正，矫正倾斜的车牌图像
+xingtaixue.m           形态学处理，对二值图像进行腐蚀膨胀等操作
+caijian.m              去除边框，裁剪车牌图像的黑边区域
+touying.m              垂直投影，用于字符分割
+zifu_shibie.m          字符识别，基于模板匹配识别车牌字符
+normalize_templates.m  模板标准化，统一字符模板的尺寸和格式
+fix_template_colors.m  模板颜色修复，确保模板为白字黑底
+车牌图像/                测试图片目录（车牌1.jpg ~ 车牌30.jpg）
+字符模板/               字符模板目录（用于模板匹配识别）
+车牌汉字库/             汉字模板目录（省份简称字符）
